@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+  overflow-x: hidden;
+}
+
+.headcontainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo img {
+  width: 55px;
+}
+
+.otherc a, .others a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 500;
+  position: relative;
+}
+
+.otherc a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.otherc a:hover::after {
+  width: 100%;
+}
+
+.homecontainer {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.homecontainer h1 {
+  font-size: 45px;
+  background: linear-gradient(45deg, #38bdf8, #6366f1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.homecontainer h2 {
+  color: #94a3b8;
+  margin-top: 10px;
+}
+
+.pp {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.Shop {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #6366f1, #06b6d4);
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.Shop:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(99,102,241,0.5);
+}
+
+.productcontainer {
+  padding: 30px;
+}
+
+.search input {
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  width: 260px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.Cart, .price {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.productcontainer button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(45deg, #22c55e, #4ade80);
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.productcontainer button:hover {
+  transform: scale(1.1);
+}
+
+.ll {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.procard {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 15px;
+  transition: 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+.procard:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.procard img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.title {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.pric {
+  color: #22c55e;
+  font-size: 18px;
+}
+
+.discount {
+  color: #f43f5e;
+}
+
+.rat {
+  color: gold;
+}
+
+.procard button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(45deg, #f59e0b, #ef4444);
+  cursor: pointer;
+}
+
+.procard button:hover {
+  transform: scale(1.1);
+}
+
+.buycontainer {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(25px);
+}
+
+.buycontainer h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.buycontainer p {
+  color: #cbd5f5;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.buycontainer button {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(45deg, #22c55e, #4ade80);
+  cursor: pointer;
+}
+
+.buycontainer button:hover {
+  transform: scale(1.1);
+}
+
+.aboutcontainer, .conatcontainer {
+  padding: 40px;
+  text-align: center;
+}
+
+.footercontainer {
+  margin-top: 50px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+}
+
+.footercontainer ul {
+  list-style: none;
+}
+
+.footercontainer a {
+  text-decoration: none;
+  color: #e2e8f0;
+}
+
+.footercontainer a:hover {
+  color: #38bdf8;
+}
+
+.inp {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 100px auto;
+  gap: 15px;
+}
+
+.inp input {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.inp button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(45deg, #6366f1, #06b6d4);
+  cursor: pointer;
+}
+
+.inp button:hover {
+  transform: scale(1.05);
+}
